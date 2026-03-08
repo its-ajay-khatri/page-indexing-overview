@@ -25,8 +25,8 @@ Settings.llm = Gemini(
 
 # Also explicitly update the Settings to be safe
 Settings.context_window = 1000000
-Settings.num_output = 2048
-
+Settings.num_output = 2048        #num output limit
+ 
 print("📂 Loading stored Tree Index...")
 storage_context = StorageContext.from_defaults(persist_dir="./storage")
 index = load_index_from_storage(storage_context)
